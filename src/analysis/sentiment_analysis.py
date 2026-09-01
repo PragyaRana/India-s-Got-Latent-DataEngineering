@@ -3,7 +3,7 @@ from textblob import TextBlob
 
 df = pd.read_csv("data/processed/clean_comments.csv")
 
-def get_sentiment(text):
+def get_sentiment(text)
 
     polarity = TextBlob(str(text)).sentiment.polarity
 
