@@ -11,7 +11,7 @@ words = text.split()
 stopwords = {
     "the","is","a","an","and","to","of",
     "in","for","this","that","it","on",
-    "with","i","you","samay","raina"
+    "with","i","you","samay","raina";
 }
 
 words = [w for w in words if w not in stopwords and len(w) > 2]
